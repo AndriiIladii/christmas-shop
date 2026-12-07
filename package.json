@@ -1,7 +1,7 @@
 {
   "name": "christmas-shop",
   "version": "1.0.0",
-  "description": "A two-page Christmas gift shop built from a Figma design for the [RS School JS/Frontend course](https://github.com/rolling-scopes-school/js-fe-course-en/blob/main/tasks/christmas-shop/christmas-shop.md).\r Part 1 is the fixed layout ([task and criteria](https://github.com/rolling-scopes-school/js-fe-course-en/blob/main/tasks/christmas-shop/christmas-shop-part1.md)); parts 2 and 3 add the responsive layout and the interactivity.",
+  "description": "Christmas Shop layout (RS School)",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
