@@ -6,12 +6,19 @@ $color-text-dark: #181c29;
 $color-white: #fff;
 $color-white-40: rgba(255, 255, 255, 0.4);
 $color-white-20: rgba(255, 255, 255, 0.2);
-$color-purple: #4361ff;
-$color-pink: #ff43f7;
-$color-green: #06a44f;
+$color-category-work: #4361ff;
+$color-category-harmony: #ff43f7;
+$color-category-health: #06a44f;
 $color-background: #ecf3f8;
 $color-overlay: rgba(24, 28, 41, 0.8);
 
-//Font
+// Font
 $font-main: "Montserrat", sans-serif;
 $font-accent: "Allura", cursive;
+
+// Container
+$container-width: 1440px;
+$container-padding-x: 82px;
+
+// Section
+$section-padding-y: 60px;
