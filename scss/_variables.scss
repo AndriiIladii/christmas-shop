@@ -1,11 +1,11 @@
 // Colors
 
 $color-primary: #ff4646;
-$color-red-alpha: rgba(255, 70, 70, 0.1);
+$color-primary-10: rgba(255, 70, 70, 0.1);
 $color-text-dark: #181c29;
 $color-white: #fff;
-$color-white-alpha: rgba(255, 255, 255, 0.4);
-$color-white-alpha-two: rgba(255, 255, 255, 0.2);
+$color-white-40: rgba(255, 255, 255, 0.4);
+$color-white-20: rgba(255, 255, 255, 0.2);
 $color-purple: #4361ff;
 $color-pink: #ff43f7;
 $color-green: #06a44f;
@@ -14,3 +14,4 @@ $color-overlay: rgba(24, 28, 41, 0.8);
 
 //Font
 $font-main: "Montserrat", sans-serif;
+$font-accent: "Allura", cursive;
