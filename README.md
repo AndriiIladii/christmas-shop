@@ -12,15 +12,17 @@ Part 1 is the fixed layout ([task and criteria](https://github.com/rolling-scope
 ## How to run
 
 1. Clone the repo and open the folder.
-2. Compile styles: `npx sass --watch scss/main.scss css/style.css`
-3. Open `index.html` in the browser (or use Live Server in VS Code).
+2. Install dependencies: `npm i`
+3. Compile styles and watch for changes: `npm run watch`
+4. Open `index.html` in the browser (or use Live Server in VS Code).
 
 ## Structure
 
 - `index.html` – home page
 - `gifts.html` – gifts page
-- `scss/` – styles: `_normalize`, `_variables` (style guide), `_base` (typography), `_layout` (container), `_buttons`
+- `scss/` – styles: `_normalize`, `_variables` (style guide), `_base` (typography and layout), `_buttons`
 - `css/` – compiled CSS and source map (do not edit by hand)
+- `assets/` – images and icons (favicon in `assets/favicon/`)
 
 ## Deploy
 
