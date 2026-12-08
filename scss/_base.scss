@@ -79,21 +79,53 @@ p {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   font-weight: 600;
+
+  &--work {
+    color: $color-category-work;
+  }
+
+  &--health {
+    color: $color-category-health;
+  }
+
+  &--harmony {
+    color: $color-category-harmony;
+  }
 }
 
-.tag--work {
-  color: $color-category-work;
-}
-
-.tag--health {
-  color: $color-category-health;
-}
-
-.tag--harmony {
-  color: $color-category-harmony;
+.card__wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
 }
 
 .card {
   background-color: $color-background;
   border-radius: 1.25rem;
+  min-height: 342px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  &__img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    height: 230px;
+  }
+
+  &__info {
+    flex-grow: 1;
+    row-gap: 0.5rem;
+    background-color: $color-white;
+    border-radius: 1.25rem;
+    padding: 20px;
+  }
+
+  &__title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
 }
