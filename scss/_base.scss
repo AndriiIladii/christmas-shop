@@ -73,6 +73,14 @@ p {
   text-align: center;
 }
 
+.tag {
+  font-size: 0.75rem;
+  line-height: 1.3;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
 .tag--work {
   color: $color-category-work;
 }
@@ -83,4 +91,9 @@ p {
 
 .tag--harmony {
   color: $color-category-harmony;
+}
+
+.card {
+  background-color: $color-background;
+  border-radius: 1.25rem;
 }
