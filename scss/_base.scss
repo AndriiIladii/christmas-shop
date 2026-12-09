@@ -6,6 +6,10 @@
   border: none;
 }
 
+li {
+  list-style-type: none;
+}
+
 body {
   font-family: $font-main;
   color: $color-text-dark;
