@@ -341,11 +341,11 @@ p {
   justify-content: space-between;
   align-items: center;
 }
-.header__nav--list {
+.header__list {
   display: flex;
   column-gap: 0.5rem;
 }
-.header__nav--list__item {
+.header__item {
   cursor: pointer;
   margin: 0;
   padding: 0;
@@ -361,6 +361,11 @@ p {
   text-transform: uppercase;
   border-radius: 0.75rem;
   transition: all 0.3s ease;
+}
+.header__link--active {
+  background: rgba(255, 70, 70, 0.1);
+  border-radius: 0.75rem;
+  color: #ff4646;
 }
 .header__link:hover {
   background: rgba(255, 70, 70, 0.1);
