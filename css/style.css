@@ -187,7 +187,6 @@ summary {
 * {
   padding: 0px;
   margin: 0px;
-  border: none;
 }
 
 body {
@@ -360,15 +359,16 @@ p {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   border-radius: 0.75rem;
-  transition: all 0.3s ease;
+  transition: color background-color 0.3s ease;
 }
 .header__link--active {
-  background: rgba(255, 70, 70, 0.1);
+  background-color: rgba(255, 70, 70, 0.1);
   border-radius: 0.75rem;
   color: #ff4646;
+  cursor: default;
 }
 .header__link:hover {
-  background: rgba(255, 70, 70, 0.1);
+  background-color: rgba(255, 70, 70, 0.1);
   border-radius: 0.75rem;
   color: #ff4646;
 }

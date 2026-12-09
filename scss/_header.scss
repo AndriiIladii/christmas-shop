@@ -29,16 +29,17 @@
     letter-spacing: 0.05em;
     text-transform: uppercase;
     border-radius: 0.75rem;
-    transition: all 0.3s ease;
+    transition: color background-color 0.3s ease;
 
     &--active {
-      background: $color-primary-10;
+      background-color: $color-primary-10;
       border-radius: 0.75rem;
       color: $color-primary;
+      cursor: default;
     }
 
     &:hover {
-      background: $color-primary-10;
+      background-color: $color-primary-10;
       border-radius: 0.75rem;
       color: $color-primary;
     }
