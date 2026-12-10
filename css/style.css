@@ -70,6 +70,20 @@ small {
 /**
 Prevent 'sub' and 'sup' elements from affecting the line height in all browsers.
 */
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
 sub,
 sup {
   font-size: 75%;
@@ -210,6 +224,7 @@ h1 {
   font-size: 2rem;
   line-height: 1.5;
   letter-spacing: 0.18em;
+  color: #fff;
 }
 
 h2 {
@@ -242,6 +257,7 @@ p {
   line-height: 1;
   font-weight: 400;
   letter-spacing: 0.05em;
+  color: #fff;
 }
 
 .container {
@@ -260,22 +276,16 @@ p {
   background: #181c29;
   color: #fff;
   text-transform: uppercase;
-  font-size: 1.25rem;
+  font-size: 0.75rem;
   font-weight: 600;
+  cursor: pointer;
   letter-spacing: 0.05em;
   line-height: 1.3;
+  transition: color 0.3s ease, background-color 0.3s ease;
 }
 .button-main:hover {
   background: #fff;
   color: #181c29;
-}
-
-.section-header {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  row-gap: 0.75rem;
-  text-align: center;
 }
 
 .tag {
@@ -351,7 +361,7 @@ p {
   list-style: none;
 }
 .header__link {
-  text-decoration: none;
+  display: inline-block;
   padding: 0.75rem 1.5rem;
   color: #181c29;
   font-size: 0.75rem;
@@ -359,7 +369,7 @@ p {
   letter-spacing: 0.05em;
   text-transform: uppercase;
   border-radius: 0.75rem;
-  transition: color background-color 0.3s ease;
+  transition: color 0.3s ease, background-color 0.3s ease;
 }
 .header__link--active {
   background-color: rgba(255, 70, 70, 0.1);
@@ -371,6 +381,29 @@ p {
   background-color: rgba(255, 70, 70, 0.1);
   border-radius: 0.75rem;
   color: #ff4646;
+}
+
+.hero {
+  background-image: url(../assets/hero/hero-background.jpg);
+  background-color: #ff4646;
+  background-size: cover;
+  background-position: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 120px 0;
+}
+.hero__wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero__info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  row-gap: 0.75rem;
+  max-width: 440px;
 }
 
 /*# sourceMappingURL=style.css.map */
