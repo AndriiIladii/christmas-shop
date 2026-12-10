@@ -1,0 +1,26 @@
+@use "./variables" as *;
+
+.hero {
+  background-image: url(../assets/hero/hero-background.jpg);
+  background-color: $color-primary;
+  background-size: cover;
+  background-position: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 120px 0;
+
+  &__wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    row-gap: 0.75rem;
+    max-width: 440px;
+  }
+}
