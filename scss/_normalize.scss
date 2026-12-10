@@ -84,20 +84,6 @@ small {
 Prevent 'sub' and 'sup' elements from affecting the line height in all browsers.
 */
 
-a {
-  text-decoration: none;
-}
-
-img {
-  display: block;
-}
-
-img,
-svg {
-  max-width: 100%;
-  height: auto;
-}
-
 sub,
 sup {
   font-size: 75%;
