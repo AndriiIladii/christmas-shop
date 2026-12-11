@@ -431,6 +431,9 @@ svg {
   background-repeat: no-repeat;
   background-position: center;
 }
+.about__title {
+  color: #181c29;
+}
 .about__wrapper {
   display: flex;
   justify-content: space-between;

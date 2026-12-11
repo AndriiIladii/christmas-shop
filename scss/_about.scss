@@ -6,6 +6,9 @@
   background-size: 1440px auto;
   background-repeat: no-repeat;
   background-position: center;
+  &__title {
+    color: $color-text-dark;
+  }
   &__wrapper {
     display: flex;
     justify-content: space-between;
