@@ -74,6 +74,10 @@ svg {
   font-weight: 400;
   letter-spacing: 0.05em;
   color: $color-white;
+
+  &--red {
+    color: $color-primary;
+  }
 }
 
 .container {

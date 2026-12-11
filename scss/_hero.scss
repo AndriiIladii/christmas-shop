@@ -3,8 +3,9 @@
 .hero {
   background-image: url(../assets/hero/hero-background.jpg);
   background-color: $color-primary;
-  background-size: cover;
+  background-size: 1440px auto;
   background-position: center;
+  background-repeat: no-repeat;
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
   padding: 120px 0;

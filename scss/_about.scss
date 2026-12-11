@@ -1,0 +1,29 @@
+@use "./variables" as *;
+
+.about {
+  background-image: url(../assets/about/about-bg.jpg);
+  background-color: $color-primary;
+  background-size: 1440px auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    background-color: $color-white;
+    border-radius: 1.5rem;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.5rem;
+    padding: 100px 60px;
+    max-width: 546px;
+  }
+
+  &__image {
+    img {
+      border-radius: 1.5rem;
+    }
+  }
+}

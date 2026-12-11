@@ -70,20 +70,6 @@ small {
 /**
 Prevent 'sub' and 'sup' elements from affecting the line height in all browsers.
 */
-a {
-  text-decoration: none;
-}
-
-img {
-  display: block;
-}
-
-img,
-svg {
-  max-width: 100%;
-  height: auto;
-}
-
 sub,
 sup {
   font-size: 75%;
@@ -251,6 +237,20 @@ p {
   line-height: 1.48;
 }
 
+a {
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
 .caption {
   font-family: "Allura", cursive;
   font-size: 1.5rem;
@@ -258,6 +258,9 @@ p {
   font-weight: 400;
   letter-spacing: 0.05em;
   color: #fff;
+}
+.caption--red {
+  color: #ff4646;
 }
 
 .container {
@@ -286,6 +289,14 @@ p {
 .button-main:hover {
   background: #fff;
   color: #181c29;
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 0.75rem;
+  text-align: center;
 }
 
 .tag {
@@ -386,7 +397,7 @@ p {
 .hero {
   background-image: url(../assets/hero/hero-background.jpg);
   background-color: #ff4646;
-  background-size: cover;
+  background-size: 1440px auto;
   background-position: center;
   border-top-left-radius: 20px;
   border-top-right-radius: 20px;
@@ -404,6 +415,29 @@ p {
   text-align: center;
   row-gap: 0.75rem;
   max-width: 440px;
+}
+
+.about {
+  background-image: url(../assets/about/about-bg.jpg);
+  background-color: #ff4646;
+  background-size: 1440px auto;
+  background-position: center;
+}
+.about__wrapper {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  border-radius: 1.5rem;
+}
+.about__info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5rem;
+  padding: 100px 60px;
+  max-width: 546px;
+}
+.about__image img {
+  border-radius: 1.5rem;
 }
 
 /*# sourceMappingURL=style.css.map */
