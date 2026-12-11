@@ -1,0 +1,15 @@
+@use "./variables" as *;
+
+.best-gifts {
+  background-image: url(../assets/best-gifts/best-gifts-bg.jpg);
+  background-color: $color-primary;
+  background-size: 1440px auto;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+}
