@@ -464,4 +464,65 @@ svg {
   gap: 12px;
 }
 
+.cta {
+  background-image: url(../assets/cta/cta-bg.jpg);
+  background-color: #ff4646;
+  background-size: 1440px auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 120px 0;
+}
+.cta__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+.cta__info {
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 1.5rem;
+}
+
+.timer {
+  border-radius: 1.5rem;
+  padding: 0.5rem 0.75rem 0.75rem;
+  background-color: rgba(255, 255, 255, 0.4);
+  display: flex;
+}
+.timer__item {
+  padding: 0 16px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.timer__item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 20px;
+  background-color: rgba(255, 255, 255, 0.4);
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+}
+.timer__value {
+  font-size: 1.5rem;
+  line-height: 1.52;
+  letter-spacing: 0.16em;
+  font-weight: 600;
+}
+.timer__label {
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.3;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
 /*# sourceMappingURL=style.css.map */
