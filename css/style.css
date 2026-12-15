@@ -486,13 +486,14 @@ svg {
   align-items: center;
   row-gap: 1.5rem;
 }
-.cta__timer {
+
+.timer {
   border-radius: 1.5rem;
   padding: 0.5rem 0.75rem 0.75rem;
   background-color: rgba(255, 255, 255, 0.4);
   display: flex;
 }
-.cta__timer--item {
+.timer__item {
   padding: 0 16px;
   color: #fff;
   display: flex;
@@ -500,23 +501,23 @@ svg {
   align-items: center;
   position: relative;
 }
-.cta__timer--item:not(:last-child)::after {
+.timer__item:not(:last-child)::after {
   content: "";
   position: absolute;
   width: 1px;
   height: 20px;
   background-color: rgba(255, 255, 255, 0.4);
-  top: 10px;
-  transform: translate(-50%, 50%);
+  top: 50%;
+  transform: translateY(-50%);
   right: 0;
 }
-.cta__timer--value {
+.timer__value {
   font-size: 1.5rem;
   line-height: 1.52;
   letter-spacing: 0.16em;
   font-weight: 600;
 }
-.cta__timer--label {
+.timer__label {
   font-weight: 600;
   font-size: 0.75rem;
   line-height: 1.3;
