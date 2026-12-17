@@ -1,0 +1,53 @@
+@use "./variables" as *;
+
+.footer {
+  &__cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 0.75rem;
+    background-color: $color-background;
+    border-radius: 1.25rem;
+    padding: 1.25rem 4.375rem;
+    color: $color-text-dark;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $color-primary;
+    }
+
+    &--title {
+      font-size: 1.5rem;
+      line-height: 1.52;
+      letter-spacing: 0.16em;
+    }
+
+    &--subtitle {
+      letter-spacing: 0.08em;
+    }
+  }
+
+  &__socials {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 23px;
+  }
+
+  &__copyrights {
+    display: flex;
+    margin-top: 0.75rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
