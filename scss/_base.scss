@@ -79,6 +79,11 @@ svg {
   &--red {
     color: $color-primary;
   }
+
+  &--dark {
+    color: $color-text-dark;
+    margin-top: 0.75rem;
+  }
 }
 
 .container {
