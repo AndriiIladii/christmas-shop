@@ -1,0 +1,64 @@
+@use "./variables" as *;
+
+.slider {
+  background-image: url(../assets/slider/slider-bg.jpg);
+  background-color: $color-primary;
+  background-size: 1440px auto;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  &__viewport {
+    overflow: hidden;
+    margin-right: -$container-padding-x;
+  }
+
+  &__wrapper {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex: 0 0 auto;
+    span {
+      font-weight: 600;
+      font-size: 80px;
+      text-align: center;
+      text-transform: uppercase;
+      color: $color-white;
+    }
+  }
+
+  &__buttons {
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    justify-content: flex-end;
+    button {
+      cursor: pointer;
+      background-color: transparent;
+      border: 1px solid #fff;
+      border-radius: 20px;
+      width: 56px;
+      height: 56px;
+      color: $color-white;
+      transition:
+        color 0.3s ease,
+        background-color 0.3s ease;
+
+      &:disabled {
+        border: 1px solid $color-white-40;
+        color: $color-white-40;
+        cursor: auto;
+      }
+
+      &:not(:disabled):hover {
+        background-color: $color-white;
+        color: $color-primary;
+      }
+    }
+  }
+}
