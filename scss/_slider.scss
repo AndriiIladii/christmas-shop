@@ -9,7 +9,7 @@
 
   &__viewport {
     overflow: hidden;
-    margin-right: -82px;
+    margin-right: -$container-padding-x;
   }
 
   &__wrapper {
@@ -21,7 +21,7 @@
     display: flex;
     align-items: center;
     gap: 1.5rem;
-    flex: 1 0 auto;
+    flex: 0 0 auto;
     span {
       font-weight: 600;
       font-size: 80px;
@@ -50,7 +50,8 @@
         background-color 0.3s ease;
 
       &:disabled {
-        border: 1px solid rgba(255, 255, 255, 0.4);
+        border: 1px solid $color-white-40;
+        color: $color-white-40;
         cursor: auto;
       }
 
