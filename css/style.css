@@ -455,6 +455,60 @@ svg {
   border-radius: 1.5rem;
 }
 
+.slider {
+  background-image: url(../assets/slider/slider-bg.jpg);
+  background-color: #ff4646;
+  background-size: 1440px auto;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.slider__viewport {
+  overflow: hidden;
+  margin-right: -82px;
+}
+.slider__wrapper {
+  display: flex;
+  gap: 1.5rem;
+}
+.slider__item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1 0 auto;
+}
+.slider__item span {
+  font-weight: 600;
+  font-size: 80px;
+  text-align: center;
+  text-transform: uppercase;
+  color: #fff;
+}
+.slider__buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  justify-content: flex-end;
+}
+.slider__buttons button {
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid #fff;
+  border-radius: 20px;
+  width: 56px;
+  height: 56px;
+  color: #fff;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+.slider__buttons button:disabled {
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  cursor: auto;
+}
+.slider__buttons button:not(:disabled):hover {
+  background-color: #fff;
+  color: #ff4646;
+}
+
 .best-gifts {
   background-image: url(../assets/best-gifts/best-gifts-bg.jpg);
   background-color: #ff4646;
@@ -557,7 +611,7 @@ svg {
   line-height: 1.52;
   letter-spacing: 0.16em;
 }
-.footer__card--subtitle {
+.footer__card-subtitle {
   letter-spacing: 0.08em;
 }
 .footer__socials {
