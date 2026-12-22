@@ -33,6 +33,7 @@
     &.active {
       background-color: $color-white-20;
       border-radius: 0.75rem;
+      cursor: auto;
     }
 
     &:not(.active):hover {
