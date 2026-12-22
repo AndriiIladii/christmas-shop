@@ -28,20 +28,34 @@
     text-transform: uppercase;
     cursor: pointer;
     color: $color-white;
-    // transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease;
 
-    // &.active {
-    //   background-color: $color-white-20;
-    //   border-radius: 0.75rem;
-    // }
+    &.active {
+      background-color: $color-white-20;
+      border-radius: 0.75rem;
+    }
 
-    // &:hover {
-    //   background-color: $color-white-20;
-    //   border-radius: 0.75rem;
-    // }
+    &:not(.active):hover {
+      background-color: $color-white-20;
+      border-radius: 0.75rem;
+    }
   }
 
   &__items {
     margin-top: 1.5rem;
   }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
 }

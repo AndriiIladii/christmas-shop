@@ -283,6 +283,12 @@ button {
   padding-block: 60px;
 }
 
+.visually-hidden {
+  visibility: hidden;
+  pointer-events: none;
+  position: absolute;
+}
+
 .button-main {
   border-radius: 1.25rem;
   padding: 1.25rem 2rem;
@@ -661,9 +667,31 @@ button {
   text-transform: uppercase;
   cursor: pointer;
   color: #fff;
+  transition: background-color 0.3s ease;
+}
+.gifts__button.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
+}
+.gifts__button:not(.active):hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 0.75rem;
 }
 .gifts__items {
   margin-top: 1.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
 }
 
 /*# sourceMappingURL=style.css.map */
