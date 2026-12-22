@@ -68,6 +68,11 @@ svg {
   height: auto;
 }
 
+button {
+  background-color: transparent;
+  border: none;
+}
+
 .caption {
   font-family: $font-accent;
   font-size: 1.5rem;
