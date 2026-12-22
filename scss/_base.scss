@@ -100,9 +100,3 @@ button {
 .section {
   padding-block: $section-padding-y;
 }
-
-.visually-hidden {
-  visibility: hidden;
-  pointer-events: none;
-  position: absolute;
-}
