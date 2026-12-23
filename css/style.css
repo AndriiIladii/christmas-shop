@@ -189,7 +189,13 @@ summary {
   margin: 0px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
+  max-width: 1440px;
+  margin: 0 auto;
   font-family: "Montserrat", sans-serif;
   color: #181c29;
   font-size: 1rem;
@@ -495,7 +501,7 @@ button {
   gap: 1.5rem;
   justify-content: flex-end;
 }
-.slider__buttons button {
+.slider__button {
   cursor: pointer;
   background-color: transparent;
   border: 1px solid #fff;
@@ -505,12 +511,12 @@ button {
   color: #fff;
   transition: color 0.3s ease, background-color 0.3s ease;
 }
-.slider__buttons button:disabled {
+.slider__button:disabled {
   border: 1px solid rgba(255, 255, 255, 0.4);
   color: rgba(255, 255, 255, 0.4);
   cursor: auto;
 }
-.slider__buttons button:not(:disabled):hover {
+.slider__button:not(:disabled):hover {
   background-color: #fff;
   color: #ff4646;
 }

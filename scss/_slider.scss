@@ -37,28 +37,29 @@
     align-items: center;
     gap: 1.5rem;
     justify-content: flex-end;
-    button {
-      cursor: pointer;
-      background-color: transparent;
-      border: 1px solid $color-white;
-      border-radius: 20px;
-      width: 56px;
-      height: 56px;
-      color: $color-white;
-      transition:
-        color 0.3s ease,
-        background-color 0.3s ease;
+  }
 
-      &:disabled {
-        border: 1px solid $color-white-40;
-        color: $color-white-40;
-        cursor: auto;
-      }
+  &__button {
+    cursor: pointer;
+    background-color: transparent;
+    border: 1px solid $color-white;
+    border-radius: 20px;
+    width: 56px;
+    height: 56px;
+    color: $color-white;
+    transition:
+      color 0.3s ease,
+      background-color 0.3s ease;
 
-      &:not(:disabled):hover {
-        background-color: $color-white;
-        color: $color-primary;
-      }
+    &:disabled {
+      border: 1px solid $color-white-40;
+      color: $color-white-40;
+      cursor: auto;
+    }
+
+    &:not(:disabled):hover {
+      background-color: $color-white;
+      color: $color-primary;
     }
   }
 }
