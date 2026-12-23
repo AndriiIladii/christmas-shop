@@ -189,7 +189,13 @@ summary {
   margin: 0px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
+  max-width: 1440px;
+  margin: 0 auto;
   font-family: "Montserrat", sans-serif;
   color: #181c29;
   font-size: 1rem;
@@ -281,6 +287,19 @@ button {
 
 .section {
   padding-block: 60px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
 }
 
 .button-main {
@@ -481,7 +500,7 @@ button {
   gap: 1.5rem;
   flex: 0 0 auto;
 }
-.slider__item span {
+.slider__title {
   font-weight: 600;
   font-size: 80px;
   text-align: center;
@@ -495,7 +514,7 @@ button {
   gap: 1.5rem;
   justify-content: flex-end;
 }
-.slider__buttons button {
+.slider__button {
   cursor: pointer;
   background-color: transparent;
   border: 1px solid #fff;
@@ -505,12 +524,12 @@ button {
   color: #fff;
   transition: color 0.3s ease, background-color 0.3s ease;
 }
-.slider__buttons button:disabled {
+.slider__button:disabled {
   border: 1px solid rgba(255, 255, 255, 0.4);
   color: rgba(255, 255, 255, 0.4);
   cursor: auto;
 }
-.slider__buttons button:not(:disabled):hover {
+.slider__button:not(:disabled):hover {
   background-color: #fff;
   color: #ff4646;
 }
@@ -627,6 +646,13 @@ button {
   align-items: center;
   column-gap: 23px;
 }
+.footer__socials a {
+  color: #181c29;
+  transition: color 0.3s ease;
+}
+.footer__socials a:hover {
+  color: #ff4646;
+}
 .footer__copyrights {
   display: flex;
   margin-top: 0.75rem;
@@ -674,19 +700,6 @@ button {
 }
 .gifts__items {
   margin-top: 1.5rem;
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  border: 0;
-  padding: 0;
-  white-space: nowrap;
-  clip-path: inset(100%);
-  clip: rect(0 0 0 0);
-  overflow: hidden;
 }
 
 /*# sourceMappingURL=style.css.map */

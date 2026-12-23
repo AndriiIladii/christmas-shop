@@ -5,7 +5,13 @@
   margin: 0px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
+  max-width: 1440px;
+  margin: 0 auto;
   font-family: $font-main;
   color: $color-text-dark;
   font-size: 1rem;
@@ -99,4 +105,17 @@ button {
 
 .section {
   padding-block: $section-padding-y;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
 }
