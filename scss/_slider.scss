@@ -22,13 +22,14 @@
     align-items: center;
     gap: 1.5rem;
     flex: 0 0 auto;
-    span {
-      font-weight: 600;
-      font-size: 80px;
-      text-align: center;
-      text-transform: uppercase;
-      color: $color-white;
-    }
+  }
+
+  &__title {
+    font-weight: 600;
+    font-size: 80px;
+    text-align: center;
+    text-transform: uppercase;
+    color: $color-white;
   }
 
   &__buttons {

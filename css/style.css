@@ -289,6 +289,19 @@ button {
   padding-block: 60px;
 }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
+}
+
 .button-main {
   border-radius: 1.25rem;
   padding: 1.25rem 2rem;
@@ -487,7 +500,7 @@ button {
   gap: 1.5rem;
   flex: 0 0 auto;
 }
-.slider__item span {
+.slider__title {
   font-weight: 600;
   font-size: 80px;
   text-align: center;
@@ -680,19 +693,6 @@ button {
 }
 .gifts__items {
   margin-top: 1.5rem;
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  border: 0;
-  padding: 0;
-  white-space: nowrap;
-  clip-path: inset(100%);
-  clip: rect(0 0 0 0);
-  overflow: hidden;
 }
 
 /*# sourceMappingURL=style.css.map */
