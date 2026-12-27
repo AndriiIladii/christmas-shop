@@ -8,6 +8,12 @@
     align-items: center;
   }
 
+  &__nav {
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+
   &__list {
     display: flex;
     column-gap: 0.5rem;
@@ -45,5 +51,29 @@
       border-radius: 0.75rem;
       color: $color-primary;
     }
+  }
+
+  &__burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: 0;
+    cursor: pointer;
+    padding: 4px;
+
+    @media (max-width: 768px) {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+
+  &__burger span {
+    width: 21px;
+    height: 1px;
+    background: $color-text-dark;
   }
 }
