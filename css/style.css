@@ -284,6 +284,11 @@ button {
   margin: 0 auto;
   padding: 0 82px;
 }
+@media (max-width: 768px) {
+  .container {
+    padding: 0 0.5rem;
+  }
+}
 
 .section {
   padding-block: 60px;
@@ -489,6 +494,11 @@ button {
 .slider__viewport {
   overflow: hidden;
   margin-right: -82px;
+}
+@media (max-width: 768px) {
+  .slider__viewport {
+    margin-right: -0.5rem;
+  }
 }
 .slider__wrapper {
   display: flex;

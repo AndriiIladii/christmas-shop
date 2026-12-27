@@ -10,6 +10,10 @@
   &__viewport {
     overflow: hidden;
     margin-right: -$container-padding-x;
+
+    @media (max-width: 768px) {
+      margin-right: -0.5rem;
+    }
   }
 
   &__wrapper {
