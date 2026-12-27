@@ -501,6 +501,11 @@ button {
   background-color: #fff;
   border-radius: 1.5rem;
 }
+@media (max-width: 768px) {
+  .about__wrapper {
+    min-height: 528px;
+  }
+}
 @media (max-width: 490px) {
   .about__wrapper {
     flex-direction: column;
