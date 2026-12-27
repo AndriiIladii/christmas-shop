@@ -101,6 +101,10 @@ button {
   max-width: $container-width;
   margin: 0 auto;
   padding: 0 $container-padding-x;
+
+  @media (max-width: 768px) {
+    padding: 0 0.5rem;
+  }
 }
 
 .section {
