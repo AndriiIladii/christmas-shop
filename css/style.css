@@ -501,6 +501,16 @@ button {
   background-color: #fff;
   border-radius: 1.5rem;
 }
+@media (max-width: 768px) {
+  .about__wrapper {
+    min-height: 528px;
+  }
+}
+@media (max-width: 490px) {
+  .about__wrapper {
+    flex-direction: column;
+  }
+}
 .about__info {
   display: flex;
   flex-direction: column;
@@ -508,8 +518,43 @@ button {
   padding: 100px 60px;
   max-width: 546px;
 }
+@media (max-width: 768px) {
+  .about__info {
+    padding: 60px 46px;
+    max-width: 345px;
+  }
+}
+@media (max-width: 490px) {
+  .about__info {
+    padding: 60px 20px;
+    row-gap: 20px;
+    max-width: none;
+  }
+}
+@media (max-width: 768px) {
+  .about__image {
+    width: 50%;
+  }
+}
+@media (max-width: 490px) {
+  .about__image {
+    width: 100%;
+  }
+}
 .about__image img {
   border-radius: 1.5rem;
+}
+@media (max-width: 768px) {
+  .about__image img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+  }
+}
+@media (max-width: 490px) {
+  .about__image img {
+    height: 528px;
+  }
 }
 
 .slider {
