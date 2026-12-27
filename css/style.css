@@ -353,7 +353,8 @@ button {
 
 .card__wrapper {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, 310px);
+  justify-content: center;
   gap: 12px;
 }
 
@@ -626,7 +627,8 @@ button {
 }
 .best-gifts__list {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, 310px);
+  justify-content: center;
   gap: 12px;
 }
 
