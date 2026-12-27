@@ -15,6 +15,10 @@
     background-color: $color-white;
     border-radius: 1.5rem;
 
+    @media (max-width: 768px) {
+      min-height: 528px;
+    }
+
     @media (max-width: 490px) {
       flex-direction: column;
     }
