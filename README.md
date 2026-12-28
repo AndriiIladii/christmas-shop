@@ -26,4 +26,4 @@ Part 1 is the fixed layout ([task and criteria](https://github.com/rolling-scope
 
 ## Deploy
 
-Coming soon: GitHub Pages.
+[](https://andriiiladii.github.io/christmas-shop/)
