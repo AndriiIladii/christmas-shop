@@ -22,6 +22,15 @@
     flex-direction: column;
     align-items: center;
     row-gap: 1.5rem;
+    margin-bottom: 58px;
+
+    @media (max-width: 490px) {
+      max-width: 365px;
+    }
+
+    @media (max-width: 380px) {
+      max-width: 310px;
+    }
   }
 }
 
@@ -38,6 +47,10 @@
     flex-direction: column;
     align-items: center;
     position: relative;
+
+    @media (max-width: 380px) {
+      padding: 0 8px;
+    }
 
     &:not(:last-child)::after {
       content: "";
